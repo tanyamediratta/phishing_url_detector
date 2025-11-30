@@ -38,7 +38,7 @@ function extractFeaturesBasic(urlStr) {
 
     const httpsDomainURL = host.includes("https") ? 1 : -1;
 
-    const rest = Array(17).fill(0);
+    const rest = Array(18).fill(0);
 
     const feat = [
       usingIP,
@@ -144,7 +144,7 @@ async function predictUrl(urlStr) {
   const xgb = xgbPredict(std, model.xgboost);
 
   // Final decision — trust XGBoost more
-  const finalPred = xgb.pred;
+  const finalPred = lr.pred;
 
   console.log(
     `🔍 URL: ${urlStr}

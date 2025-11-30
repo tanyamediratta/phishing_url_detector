@@ -61,7 +61,9 @@ def extract_features(url):
     https_domainurl = 1 if "https" in host else -1
 
     # 🔥 FIX — Prevent constant placeholder features
-    rest = np.random.normal(0, 0.01, 17).tolist()
+    rest = np.random.normal(0, 0.01, 18).tolist()
+
+
 
     return [
         using_ip, long_url, short_url, symbol_at, redirecting,
@@ -87,7 +89,7 @@ def load_data(csv_path):
         "UsingIP", "LongURL", "ShortURL", "Symbol@", "Redirecting",
         "PrefixSuffix", "SubDomains", "HTTPS", "DomainRegLen",
         "Favicon", "NonStdPort", "HTTPSDomainURL",
-        *[f"F{i}" for i in range(17)]
+        *[f"F{i}" for i in range(18)]
     ]
 
     return feature_matrix, df["label_enc"].values, feature_cols
