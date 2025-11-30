@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>Phishing URL Detector</title>
+<style>
+body { font-family: Arial, sans-serif; width: 320px; padding: 12px; }
+.safe { color: #2e7d32; font-weight: bold; }
+.phish { color: #d32f2f; font-weight: bold; }
+button { margin-top: 10px; padding: 6px 10px; }
+.small { font-size: 12px; color: #555 }
+pre { background:#f6f6f6; padding:8px; overflow:auto; max-height:120px }
+</style>
+</head>
+<body>
+<h3>Phishing URL Detector</h3>
+<div id="info" class="small">No scan yet.</div>
+<div id="result"></div>
+<button id="scanBtn">Scan current tab</button>
+<h4>Details</h4>
+<div id="details" class="small"></div>
+<script src="popup.js"></script>
+</body>
+</html>

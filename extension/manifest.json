@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Phishing URL Detector (ML)",
+  "version": "1.1",
+  "description": "On-device ML-based phishing URL detection (lexical + domain + DOM features).",
+  "permissions": [
+    "tabs",
+    "storage",
+    "activeTab"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Phishing URL Detector"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content_script.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "icons": {
+    "16": "icons/protection.png",
+    "48": "icons/shield.png",
+    "128": "icons/warning.png"
+  }
+}
